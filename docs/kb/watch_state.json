@@ -10,15 +10,14 @@
   "sig": "6 posts, last 2026-09-15T01:16:18.639Z"
  },
  "hotfixes": {
-  "detail": "99924 characters of text",
-  "seen": "2026-12-17",
-  "sig": "e081ae9867404b8e"
+  "detail": "103672 characters of text",
+  "seen": "2026-12-18",
+  "sig": "b091ce5fc679a479"
  },
  "news": {
-  "detail": "9 articles",
+  "detail": "8 articles",
   "links": [
-   "/en-us/article/24315281/wow-forever-hotfixes-december-16-2026",
-   "/en-us/article/24315647/wow-celebration-pass-wow-forever-s-al-aketh-rising-comic-december-trading-post-and-more-in-wow-weekly",
+   "/en-us/article/24315281/wow-forever-hotfixes-december-17-2026",
    "/en-us/article/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
    "/en-us/article/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more",
    "/en-us/article/24316574/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow-weekly",
@@ -27,8 +26,8 @@
    "/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly",
    "/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
   ],
-  "seen": "2026-12-17",
-  "sig": "dd05f2f10d70d2cb"
+  "seen": "2026-12-18",
+  "sig": "bb351e1ddd537086"
  },
  "raids": {
   "detail": "6544 characters of text",
