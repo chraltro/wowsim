@@ -10,24 +10,25 @@
   "sig": "6 posts, last 2026-09-15T01:16:18.639Z"
  },
  "hotfixes": {
-  "detail": "103672 characters of text",
-  "seen": "2026-12-18",
-  "sig": "b091ce5fc679a479"
+  "detail": "105658 characters of text",
+  "seen": "2026-12-19",
+  "sig": "9f8b0ee1beaf4667"
  },
  "news": {
-  "detail": "8 articles",
+  "detail": "9 articles",
   "links": [
-   "/en-us/article/24315281/wow-forever-hotfixes-december-17-2026",
+   "/en-us/article/24315281/wow-forever-hotfixes-december-18-2026",
    "/en-us/article/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
    "/en-us/article/24315649/watch-the-wow-forever-podcast-design-philosophy-and-more",
    "/en-us/article/24316574/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow-weekly",
    "/en-us/article/24317684/watch-the-wow-forever-podcast-get-ready-for-raiding",
    "/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
    "/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly",
+   "/en-us/article/24319213/wow-forever-hardcore-ruleset-midnight-season-2-eclipse-update-and-more-in-wow-weekly",
    "/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
   ],
-  "seen": "2026-12-18",
-  "sig": "bb351e1ddd537086"
+  "seen": "2026-12-19",
+  "sig": "6992ff8cc02570f0"
  },
  "raids": {
   "detail": "6544 characters of text",
